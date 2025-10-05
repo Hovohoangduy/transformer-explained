@@ -1,5 +1,5 @@
 import torch.nn as nn
-from layers.scale_dot_product_attn import ScaleDotProductAttention
+from modules.layers.scale_dot_product_attn import ScaleDotProductAttention
 
 class MultiHeadAttention(nn.Module):
   def __init__(self, d_model, n_head):
